@@ -1,4 +1,4 @@
-So many hearing aid dealers are over all around in Chennai and that most of the list we are the familiar and famous adro [hearing aid dealers in Chennai](  https://www.adrohearingaid.com/about-us/).  We are so many products are launching, for example, ITC, mini RIC, IIC, ITE, and CIC. Our products are high quality suppose any issue may occur we are free services in particular months.
+So many hearing aid dealers are over all around in Chennai and that most of the list we are the familiar and famous adro [hearing aid dealers in chennai](  https://www.adrohearingaid.com/about-us/).  We are so many products are launching, for example, ITC, mini RIC, IIC, ITE, and CIC. Our products are high quality suppose any issue may occur we are free services in particular months.
 
 ![](https://www.adrohearingaid.com/wp-content/uploads/2015/03/Oticon-Intigai1.jpg)
 
